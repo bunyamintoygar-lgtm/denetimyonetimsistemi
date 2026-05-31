@@ -1,0 +1,482 @@
+﻿{
+    "tr":  {
+               "menu_dashboard":  "Dashboard",
+               "menu_suppliers":  "Tedarikçiler",
+               "menu_performance":  "Performans",
+               "menu_performance_summary":  "Performans Özeti",
+               "menu_performance_criteria":  "Kriter Performansları",
+               "menu_supplier_cards":  "Tedarikçi Karneleri",
+               "menu_audits":  "Denetimler",
+               "menu_audit_list":  "Denetim Listesi",
+               "menu_audit_plan":  "Denetim Planı",
+               "menu_audit_reports":  "Denetim Raporları",
+               "menu_nonconformities_sub":  "Uygunsuzluklar",
+               "menu_corrective_actions":  "Düzeltici Faaliyetler",
+               "menu_risk_assessment":  "Risk Değerlendirme",
+               "menu_communications":  "İletişim \u0026 Bildirimler",
+               "menu_reports":  "Raporlar",
+               "menu_documents":  "Dokümanlar",
+               "menu_settings":  "Ayarlar",
+               "menu_settings_general":  "Genel Ayarlar",
+               "menu_settings_org":  "Organizasyon Yapısı",
+               "menu_settings_users":  "Kullanıcı Yönetimi",
+               "menu_settings_process":  "Süreç Çizim Editörü",
+               "menu_settings_process2":  "Süreç Çizim Editörü v2 (X6)",
+               "menu_settings_audit_types":  "Denetim Türleri",
+               "menu_settings_templates":  "Denetim Şablonları",
+               "menu_settings_questions":  "Soru Havuzu",
+               "menu_settings_assets":  "Varlık Yönetimi",
+               "menu_settings_surec_yonetimi":  "Süreç Yönetimi",
+               "menu_collapse":  "Menüyü Daralt",
+               "menu_expand":  "Menüyü Genişlet",
+               "btn_filter":  "Filtrele",
+               "header_role_buyer":  "Satınalma Yöneticisi",
+               "logo_title":  "Tedarikçi",
+               "logo_subtitle":  "Performans Takibi",
+               "tenant_role_holding":  "Holding Yöneticisi",
+               "settings_general_title":  "Genel Sistem Ayarları",
+               "settings_system_name":  "Sistem Adı",
+               "settings_language":  "Dil",
+               "settings_timezone":  "Zaman Dilimi",
+               "settings_date_format":  "Tarih Formatı",
+               "settings_time_format":  "Saat Formatı",
+               "settings_currency":  "Para Birimi",
+               "settings_timeout":  "Oturum Zaman Aşımı (dk)",
+               "settings_page_limit":  "Sayfa Başına Satır",
+               "settings_save_btn":  "Tercihleri Kaydet",
+               "settings_notify_title":  "Bildirim Tercihleri",
+               "settings_notify_email":  "E-posta Bildirimleri",
+               "settings_notify_system":  "Sistem Bildirimleri",
+               "settings_notify_audits":  "Yeni Denetim Bildirimleri",
+               "settings_notify_ncs":  "Yeni Uygunsuzluk Bildirimleri",
+               "settings_notify_dfa":  "DÖF/DFA Gelişmeleri",
+               "settings_notify_risks":  "Yeni Risk Limit Aşımı Uyarıları",
+               "settings_notify_reports":  "Otomatik Performans Raporları",
+               "settings_notify_marketing":  "Pazarlama ve Güncelleme E-postaları",
+               "settings_theme_title":  "Sistem Tema Rengi",
+               "settings_theme_label":  "Tema Rengini Seçin",
+               "settings_logs_title":  "Ayar Değişiklik Günlüğü",
+               "views":  {
+                             "dashboard":  {
+                                               "title":  "Dashboard",
+                                               "subtitle":  "Tedarikçi performans genel görünüm"
+                                           },
+                             "tedarikciler":  {
+                                                  "title":  "Tedarikçiler",
+                                                  "subtitle":  "Kayıtlı tedarikçi havuzu ve detaylı performans izleme"
+                                              },
+                             "performans-ozeti":  {
+                                                      "title":  "Performans Özeti",
+                                                      "subtitle":  "Tedarikçi genel performans başarı oranları ve trend analizleri"
+                                                  },
+                             "kriter-performanslari":  {
+                                                           "title":  "Kriter Performansları",
+                                                           "subtitle":  "Kriter bazlı tedarikçi başarı dereceleri ve matrisleri"
+                                                       },
+                             "tedarikci-karneleri":  {
+                                                         "title":  "Tedarikçi Karneleri",
+                                                         "subtitle":  "Bireysel tedarikçi performans karneleri ve gelişim analizi"
+                                                     },
+                             "karsilastirma":  {
+                                                   "title":  "Tedarikçi Karşılaştırma",
+                                                   "subtitle":  "Tedarikçileri kriter bazlı eşleştirme ve kıyaslama"
+                                               },
+                             "hedefler":  {
+                                              "title":  "Performans Hedefleri",
+                                              "subtitle":  "Yıllık ve dönemlik tedarikçi gelişim planları"
+                                          },
+                             "denetim-takvimi":  {
+                                                     "title":  "Denetim Takvimi",
+                                                     "subtitle":  "Planlanan ve tamamlanan denetim takvim süreçleri"
+                                                 },
+                             "denetim-listesi":  {
+                                                     "title":  "Denetim Listesi",
+                                                     "subtitle":  "Tedarikçi denetim havuzu, planlamalar ve denetçi performans takibi"
+                                                 },
+                             "denetim-plani":  {
+                                                   "title":  "Denetim Planı",
+                                                   "subtitle":  "Yıllık ve dönemlik tedarikçi proses, ürün ve sistem denetim takvimi"
+                                               },
+                             "denetim-planlari":  {
+                                                      "title":  "Denetim Planları",
+                                                      "subtitle":  "Denetim soru formları ve denetim hazırlık süreçleri"
+                                                  },
+                             "denetim-raporlari":  {
+                                                       "title":  "Denetim Raporu",
+                                                       "subtitle":  "Tedarikçi proses, ürün ve sistem denetimi detaylı sonuç raporu"
+                                                   },
+                             "duzeltici-faaliyetler":  {
+                                                           "title":  "Düzeltici Faaliyetler (CAPA)",
+                                                           "subtitle":  "Uygunsuzluklara bağlı başlatılan aksiyon ve gelişim süreçleri"
+                                                       },
+                             "uygunsuzluklar":  {
+                                                    "title":  "Uygunsuzluklar",
+                                                    "subtitle":  "Saha denetimleri ve girdi kontrol kaynaklı uygunsuzluk takip ve aksiyon merkezi"
+                                                },
+                             "risk-degerlendirme":  {
+                                                        "title":  "Risk Değerlendirme",
+                                                        "subtitle":  "Tedarikçi risk matrisi ve proaktif önlem planlaması"
+                                                    },
+                             "iletisim":  {
+                                              "title":  "İletişim \u0026 Bildirimler",
+                                              "subtitle":  "Tedarikçiler ile doğrudan mesajlaşma ve sistem uyarıları"
+                                          },
+                             "raporlar":  {
+                                              "title":  "Raporlar ve Analizler",
+                                              "subtitle":  "Performans özetleri ve PDF/Excel dışa aktarım raporları"
+                                          },
+                             "dokumanlar":  {
+                                                "title":  "Dokümanlar",
+                                                "subtitle":  "Sertifikalar, kalite belgeleri ve sözleşme doküman havuzu"
+                                            },
+                             "ayarlar":  {
+                                             "title":  "Ayarlar",
+                                             "subtitle":  "Kriter ağırlıkları, kullanıcı izinleri ve sistem konfigürasyonu"
+                                         },
+                             "denetim-turleri":  {
+                                                     "title":  "Denetim Türleri Ayarları",
+                                                     "subtitle":  "Denetim türleri, kapsamları, varsayılan ve raporlama süreleri"
+                                                 },
+                             "varlik-yonetimi":  {
+                                                     "title":  "Varlık Yönetimi",
+                                                     "subtitle":  "Sistem varlık envanteri, gruplar, kategoriler ve risk derecelendirme yönetimi"
+                                                 },
+                             "surec-yonetimi":  {
+                                                    "title":  "Süreç Yönetimi",
+                                                    "subtitle":  "Organizasyonel süreçleri, kategorileri ve sahiplerini yönetin."
+                                                },
+                             "projeler":  {
+                                              "subtitle":  "TÃ¼m projelerinizi oluÅŸturabilir, dÃ¼zenleyebilir ve takip edebilirsiniz.",
+                                              "title":  "Projeler"
+                                          }
+                         },
+               "def_unit_piece":  "Adet",
+               "def_unit_meter":  "Metre",
+               "def_unit_liter":  "Litre",
+               "def_unit_kg":  "Kilogram",
+               "def_unit_box":  "Kutu",
+               "def_unit_pack":  "Paket",
+               "def_unit_set":  "Set",
+               "menu_settings_projeler":  "Projeler"
+           },
+    "en":  {
+               "menu_dashboard":  "Dashboard",
+               "menu_suppliers":  "Suppliers",
+               "menu_performance":  "Performance",
+               "menu_performance_summary":  "Performance Summary",
+               "menu_performance_criteria":  "Criteria Analysis",
+               "menu_supplier_cards":  "Supplier Scorecards",
+               "menu_audits":  "Audits",
+               "menu_audit_list":  "Audit List",
+               "menu_audit_plan":  "Audit Schedule",
+               "menu_audit_reports":  "Audit Reports",
+               "menu_nonconformities_sub":  "Non-Conformances",
+               "menu_corrective_actions":  "Corrective Actions (CAPA)",
+               "menu_risk_assessment":  "Risk Assessment",
+               "menu_communications":  "Messages \u0026 Alerts",
+               "menu_reports":  "Reports \u0026 Analytics",
+               "menu_documents":  "Documents Library",
+               "menu_settings":  "System Settings",
+               "menu_settings_general":  "General Settings",
+               "menu_settings_org":  "Organization Structure",
+               "menu_settings_users":  "User Management",
+               "menu_settings_process":  "Process Design Editor",
+               "menu_settings_process2":  "Process Design Editor v2 (X6)",
+               "menu_settings_audit_types":  "Audit Types",
+               "menu_settings_templates":  "Audit Templates",
+               "menu_settings_questions":  "Question Pool",
+               "menu_settings_assets":  "Asset Management",
+               "menu_settings_surec_yonetimi":  "Process Management",
+               "menu_collapse":  "Collapse Menu",
+               "menu_expand":  "Expand Menu",
+               "btn_filter":  "Filter",
+               "header_role_buyer":  "Procurement Manager",
+               "logo_title":  "Supplier",
+               "logo_subtitle":  "Performance Tracking",
+               "tenant_role_holding":  "Holding Admin",
+               "settings_general_title":  "General System Settings",
+               "settings_system_name":  "System Name",
+               "settings_language":  "Language",
+               "settings_timezone":  "Timezone",
+               "settings_date_format":  "Date Format",
+               "settings_time_format":  "Time Format",
+               "settings_currency":  "Currency",
+               "settings_timeout":  "Session Timeout (min)",
+               "settings_page_limit":  "Rows Per Page",
+               "settings_save_btn":  "Save Settings",
+               "settings_notify_title":  "Notification Preferences",
+               "settings_notify_email":  "Email Notifications",
+               "settings_notify_system":  "System Notifications",
+               "settings_notify_audits":  "New Audit Alerts",
+               "settings_notify_ncs":  "New Non-Conformance Alerts",
+               "settings_notify_dfa":  "Corrective Action (CAPA) Updates",
+               "settings_notify_risks":  "Risk Limit Breach Alerts",
+               "settings_notify_reports":  "Automated Performance Reports",
+               "settings_notify_marketing":  "Product Updates \u0026 Marketing",
+               "settings_theme_title":  "System Theme Color",
+               "settings_theme_label":  "Select Theme Color",
+               "settings_logs_title":  "Configuration Audit Log",
+               "views":  {
+                             "dashboard":  {
+                                               "title":  "Dashboard",
+                                               "subtitle":  "Supplier performance high-level overview"
+                                           },
+                             "tedarikciler":  {
+                                                  "title":  "Suppliers",
+                                                  "subtitle":  "Registered supplier pool and comprehensive performance tracking"
+                                              },
+                             "performans-ozeti":  {
+                                                      "title":  "Performance Summary",
+                                                      "subtitle":  "Overall supplier performance achievement rates and trend analyses"
+                                                  },
+                             "kriter-performanslari":  {
+                                                           "title":  "Criteria Analysis",
+                                                           "subtitle":  "Supplier compliance and scores filtered by individual criteria"
+                                                       },
+                             "tedarikci-karneleri":  {
+                                                         "title":  "Supplier Scorecards",
+                                                         "subtitle":  "Individual supplier scorecards, historical trends and development analysis"
+                                                     },
+                             "karsilastirma":  {
+                                                   "title":  "Supplier Comparison",
+                                                   "subtitle":  "Match and compare suppliers dynamically by custom criteria"
+                                               },
+                             "hedefler":  {
+                                              "title":  "Performance Goals",
+                                              "subtitle":  "Annual and periodic supplier development goals and milestones"
+                                          },
+                             "denetim-takvimi":  {
+                                                     "title":  "Audit Calendar",
+                                                     "subtitle":  "Scheduled and executed supplier audits visualized on a timeline"
+                                                 },
+                             "denetim-listesi":  {
+                                                     "title":  "Audit List",
+                                                     "subtitle":  "Supplier audit registry, schedules, checklists and auditor performance"
+                                                 },
+                             "denetim-plani":  {
+                                                   "title":  "Audit Schedule",
+                                                   "subtitle":  "Annual and quarterly process, product and system audit schedule"
+                                               },
+                             "denetim-planlari":  {
+                                                      "title":  "Audit Checklists",
+                                                      "subtitle":  "Audit checklists, questionnaire templates and preparation metrics"
+                                                  },
+                             "denetim-raporlari":  {
+                                                       "title":  "Audit Report",
+                                                       "subtitle":  "Supplier process, product and system audit detailed findings report"
+                                                   },
+                             "duzeltici-faaliyetler":  {
+                                                           "title":  "Corrective Actions (CAPA)",
+                                                           "subtitle":  "Corrective and preventive action (CAPA) tracking and execution hub"
+                                                       },
+                             "uygunsuzluklar":  {
+                                                    "title":  "Non-Conformances",
+                                                    "subtitle":  "Field audits and incoming inspection non-conformance log and action center"
+                                                },
+                             "risk-degerlendirme":  {
+                                                        "title":  "Risk Assessment",
+                                                        "subtitle":  "Supplier risk matrix, pro-active risk levels and prevention plans"
+                                                    },
+                             "iletisim":  {
+                                              "title":  "Messages \u0026 Alerts",
+                                              "subtitle":  "Direct messaging with suppliers and automated system warning alerts"
+                                          },
+                             "raporlar":  {
+                                              "title":  "Reports \u0026 Analytics",
+                                              "subtitle":  "Performance reports with automated PDF/Excel export functionalities"
+                                          },
+                             "dokumanlar":  {
+                                                "title":  "Documents Library",
+                                                "subtitle":  "Certificates, quality documentation, contracts and compliance vault"
+                                            },
+                             "ayarlar":  {
+                                             "title":  "System Settings",
+                                             "subtitle":  "Criteria weight parameters, user permissions and locale configurations"
+                                         },
+                             "denetim-turleri":  {
+                                                     "title":  "Audit Type Settings",
+                                                     "subtitle":  "Configure audit types, scopes, response and reporting lead times"
+                                                 },
+                             "varlik-yonetimi":  {
+                                                     "title":  "Asset Management",
+                                                     "subtitle":  "System asset inventory, groups, categories and risk rating management"
+                                                 },
+                             "surec-yonetimi":  {
+                                                    "title":  "Process Management",
+                                                    "subtitle":  "Manage organizational processes, categories, and owners."
+                                                },
+                             "projeler":  {
+                                              "subtitle":  "Create, edit and track all your corporate projects.",
+                                              "title":  "Projects"
+                                          }
+                         },
+               "def_unit_piece":  "Piece",
+               "def_unit_meter":  "Meter",
+               "def_unit_liter":  "Liter",
+               "def_unit_kg":  "Kilogram",
+               "def_unit_box":  "Box",
+               "def_unit_pack":  "Pack",
+               "def_unit_set":  "Set",
+               "menu_settings_projeler":  "Projects"
+           },
+    "de":  {
+               "menu_dashboard":  "Dashboard",
+               "menu_suppliers":  "Lieferanten",
+               "menu_performance":  "Leistung",
+               "menu_performance_summary":  "Leistungsübersicht",
+               "menu_performance_criteria":  "Kriterienanalyse",
+               "menu_supplier_cards":  "Lieferanten-Scorecards",
+               "menu_audits":  "Audits",
+               "menu_audit_list":  "Auditliste",
+               "menu_audit_plan":  "Auditplan",
+               "menu_audit_reports":  "Auditberichte",
+               "menu_nonconformities_sub":  "Abweichungen",
+               "menu_corrective_actions":  "Korrekturmaßnahmen (CAPA)",
+               "menu_risk_assessment":  "Risikobewertung",
+               "menu_communications":  "Nachrichten \u0026 Warnungen",
+               "menu_reports":  "Berichte \u0026 Analysen",
+               "menu_documents":  "Dokumentenbibliothek",
+               "menu_settings":  "Systemeinstellungen",
+               "menu_settings_general":  "Allgemeine Einstellungen",
+               "menu_settings_org":  "Organisationsstruktur",
+               "menu_settings_users":  "Benutzerverwaltung",
+               "menu_settings_process":  "Prozessdesign-Editor",
+               "menu_settings_process2":  "Prozessdesign-Editor v2 (X6)",
+               "menu_settings_audit_types":  "Audit-Typen",
+               "menu_settings_templates":  "Audit-Vorlagen",
+               "menu_settings_questions":  "Fragenpool",
+               "menu_settings_assets":  "Anlagenmanagement",
+               "menu_settings_surec_yonetimi":  "Prozessmanagement",
+               "menu_collapse":  "Menü einklappen",
+               "menu_expand":  "Menü ausklappen",
+               "btn_filter":  "Filtern",
+               "header_role_buyer":  "Einkaufsleiter",
+               "logo_title":  "Lieferant",
+               "logo_subtitle":  "Leistungsverfolgung",
+               "tenant_role_holding":  "Holding-Administrator",
+               "settings_general_title":  "Allgemeine Systemeinstellungen",
+               "settings_system_name":  "Systemname",
+               "settings_language":  "Sprache",
+               "settings_timezone":  "Zeitzone",
+               "settings_date_format":  "Datumsformat",
+               "settings_time_format":  "Zeitformat",
+               "settings_currency":  "Währung",
+               "settings_timeout":  "Sitzungs-Timeout (Min)",
+               "settings_page_limit":  "Zeilen pro Seite",
+               "settings_save_btn":  "Einstellungen speichern",
+               "settings_notify_title":  "Benachrichtigungseinstellungen",
+               "settings_notify_email":  "E-Mail-Benachrichtigungen",
+               "settings_notify_system":  "System-Benachrichtigungen",
+               "settings_notify_audits":  "Neue Audit-Warnungen",
+               "settings_notify_ncs":  "Neue Abweichungs-Warnungen",
+               "settings_notify_dfa":  "CAPA-Aktions-Updates",
+               "settings_notify_risks":  "Risikolimit-Warnungen",
+               "settings_notify_reports":  "Automatische Leistungsberichte",
+               "settings_notify_marketing":  "Produkt-Updates \u0026 Marketing",
+               "settings_theme_title":  "System-Designfarbe",
+               "settings_theme_label":  "Designfarbe wählen",
+               "settings_logs_title":  "Konfigurationsänderungsprotokoll",
+               "views":  {
+                             "dashboard":  {
+                                               "title":  "Dashboard",
+                                               "subtitle":  "Lieferantenleistung im Überblick"
+                                           },
+                             "tedarikciler":  {
+                                                  "title":  "Lieferanten",
+                                                  "subtitle":  "Registrierter Lieferantenpool und detaillierte Leistungsverfolgung"
+                                              },
+                             "performans-ozeti":  {
+                                                      "title":  "Leistungsübersicht",
+                                                      "subtitle":  "Lieferanten-Gesamtleistung, Erfolgsquoten und Trendanalysen"
+                                                  },
+                             "kriter-performanslari":  {
+                                                           "title":  "Kriterienanalyse",
+                                                           "subtitle":  "Kriterienbasierte Lieferantenleistung und Matrixanalysen"
+                                                       },
+                             "tedarikci-karneleri":  {
+                                                         "title":  "Lieferanten-Scorecards",
+                                                         "subtitle":  "Individuelle Lieferanten-Scorecards, historische Trends und Entwicklung"
+                                                     },
+                             "karsilastirma":  {
+                                                   "title":  "Lieferantenvergleich",
+                                                   "subtitle":  "Lieferanten kriterienbasiert vergleichen und bewerten"
+                                               },
+                             "hedefler":  {
+                                              "title":  "Leistungsziele",
+                                              "subtitle":  "Jährliche und periodische Lieferantenentwicklungsziele"
+                                          },
+                             "denetim-takvimi":  {
+                                                     "title":  "Auditkalender",
+                                                     "subtitle":  "Geplante und durchgeführte Audits im Zeitverlauf"
+                                                 },
+                             "denetim-listesi":  {
+                                                     "title":  "Auditliste",
+                                                     "subtitle":  "Lieferanten-Auditpool, Planungen und Auditoren-Leistung"
+                                                 },
+                             "denetim-plani":  {
+                                                   "title":  "Auditplan",
+                                                   "subtitle":  "Jährlicher und vierteljährlicher Prozess-, Produkt- und Systemauditplan"
+                                               },
+                             "denetim-planlari":  {
+                                                      "title":  "Audit-Fragebögen",
+                                                      "subtitle":  "Audit-Fragebögen und Audit-Vorbereitungsmetriken"
+                                                  },
+                             "denetim-raporlari":  {
+                                                       "title":  "Auditbericht",
+                                                       "subtitle":  "Detaillierter Auditbericht für Prozesse, Produkte und Systeme"
+                                                   },
+                             "duzeltici-faaliyetler":  {
+                                                           "title":  "Korrekturmaßnahmen (CAPA)",
+                                                           "subtitle":  "Verfolgung von Korrektur- und Vorbeugemaßnahmen"
+                                                       },
+                             "uygunsuzluklar":  {
+                                                    "title":  "Abweichungen",
+                                                    "subtitle":  "Erfassung und Verfolgung von Abweichungen aus Audits und Wareneingang"
+                                                },
+                             "risk-degerlendirme":  {
+                                                        "title":  "Risikobewertung",
+                                                        "subtitle":  "Lieferanten-Risikomatrix und proaktive Maßnahmenplanung"
+                                                    },
+                             "iletisim":  {
+                                              "title":  "Nachrichten \u0026 Warnungen",
+                                              "subtitle":  "Direktnachrichten mit Lieferanten und automatisierte Warnmeldungen"
+                                          },
+                             "raporlar":  {
+                                              "title":  "Berichte \u0026 Analysen",
+                                              "subtitle":  "Leistungsberichte mit automatisiertem PDF/Excel-Export"
+                                          },
+                             "dokumanlar":  {
+                                                "title":  "Dokumentenbibliothek",
+                                                "subtitle":  "Zertifikate, Qualitätsnachweise, Verträge und Compliance-Archiv"
+                                            },
+                             "ayarlar":  {
+                                             "title":  "Systemeinstellungen",
+                                             "subtitle":  "Kriteriengewichtung, Benutzerrechte und Systemeinstellungen"
+                                         },
+                             "denetim-turleri":  {
+                                                     "title":  "Audit-Typ-Einstellungen",
+                                                     "subtitle":  "Konfigurieren Sie Audit-Typen, Kriterien und Fristen"
+                                                 },
+                             "varlik-yonetimi":  {
+                                                     "title":  "Anlagenmanagement",
+                                                     "subtitle":  "System-Asset-Inventar, Gruppen, Kategorien und Risikobewertungsmanagement"
+                                                 },
+                             "surec-yonetimi":  {
+                                                    "title":  "Prozessmanagement",
+                                                    "subtitle":  "Verwalten Sie organisatorische Prozesse, Kategorien und Eigentümer."
+                                                },
+                             "projeler":  {
+                                              "subtitle":  "Erstellen, bearbeiten und verfolgen Sie alle Ihre Unternehmensprojekte.",
+                                              "title":  "Projekte"
+                                          }
+                         },
+               "def_unit_piece":  "Stück",
+               "def_unit_meter":  "Meter",
+               "def_unit_liter":  "Liter",
+               "def_unit_kg":  "Kilogram",
+               "def_unit_box":  "Karton",
+               "def_unit_pack":  "Paket",
+               "def_unit_set":  "Set",
+               "menu_settings_projeler":  "Projekte"
+           }
+}
